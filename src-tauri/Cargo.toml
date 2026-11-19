@@ -17,8 +17,8 @@ members = ["tun-helper"]
 [workspace.dependencies]
 log = "0.4"
 anyhow = "1"
-sysinfo = "0.39"
-netdev = "0.46"
+sysinfo = "0.40"
+netdev = "0.47"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
